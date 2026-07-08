@@ -75,39 +75,22 @@ OSS/BSS architecture
 AI observability
 Multi-cloud architecture
 4. Technical Skills
-
 Cloud
-
 AI
-
 LLMs
-
 Vector Databases
-
 Kubernetes
-
 Terraform
-
 Databricks
-
 Python
-
 Java
-
 Go
-
 Kafka
-
 Spark
-
-Snowflake
-
+Snowflake - Datadog - Prometheous
 BigQuery
-
 Azure
-
 AWS
-
 GCP
 
 5. Certifications
