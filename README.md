@@ -40,7 +40,7 @@ Accomplished Cloud Architect and AI/GenAI specialist with **20+ years** of exper
 
 ---
 
-### 2. **Verizon API Marketplace Platform**
+### 2. **Telus API Marketplace Platform**
 **Business Problem:** Monetize telecom APIs and enable third-party developers to build on 5G capabilities
 
 **Technologies:** TMF 931, CAMARA APIs, Kubernetes, AWS, Azure, Terraform, GitOps
