@@ -54,9 +54,10 @@ Accomplished Cloud Architect and AI/GenAI specialist with **20+ years** of exper
 - Established API governance, monetization, and analytics framework
 
 **Business Outcomes:**
-- Enabled 50+ third-party developers to integrate with Verizon 5G platform
+- Enabled third-party developers to integrate with Telus API Marketplace platform
 - Generated new revenue streams through API consumption models
 - Reduced time-to-market for new API offerings from months to weeks
+- Applied OAuth 2.0, API Key and mTLS SSL certificate for control-plane and user plane calls
 
 ---
 
