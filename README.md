@@ -37,6 +37,7 @@ Accomplished Cloud Architect and AI/GenAI specialist with **20+ years** of exper
 - 60% reduction in MTTR through automated root cause analysis
 - Improved incident resolution accuracy by identifying cross-service dependencies
 - Reduced operational overhead by automating routine troubleshooting tasks
+- Code is available here: https://github.com/payamdsp/RCA-Agent-for-SRE-in-Financial-Services
 
 ---
 
